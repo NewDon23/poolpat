@@ -1,0 +1,764 @@
+<!DOCTYPE html><!--BqLHeV2ykjxfWpySvInTQ-->
+<html lang="en" data-scrapbook-source="https://www.poolgames.app/" data-scrapbook-create="20260314012214115"
+  data-scrapbook-adoptedstylesheet-0=":host { z-index: var(--apkt-tokens-core-zIndex); display: block; backface-visibility: hidden; position: fixed; inset: 0px; pointer-events: none; opacity: 0; background-color: var(--apkt-tokens-theme-overlay); backdrop-filter: blur(0px); transition: opacity var(--apkt-durations-lg) var(--apkt-easings-ease-out-power-2),
+      backdrop-filter var(--apkt-durations-lg)
+        var(--apkt-easings-ease-out-power-2); will-change: opacity; }
+
+:host(.open) { opacity: 1; backdrop-filter: blur(8px); }
+
+:host(.appkit-modal) { position: relative; pointer-events: unset; background: none; width: 100%; opacity: 1; }
+
+wui-card { max-width: var(--apkt-modal-width); width: 100%; position: relative; outline: none; transform: translateY(4px); box-shadow: rgba(0, 0, 0, 0.05) 0px 2px 8px 0px; transition: transform var(--apkt-durations-lg)
+        var(--apkt-easings-ease-out-power-2),
+      border-radius var(--apkt-durations-lg)
+        var(--apkt-easings-ease-out-power-1),
+      background-color var(--apkt-durations-lg)
+        var(--apkt-easings-ease-out-power-1),
+      box-shadow var(--apkt-durations-lg)
+        var(--apkt-easings-ease-out-power-1); will-change: border-radius, background-color, transform, box-shadow; background-color: var(--apkt-tokens-theme-backgroundPrimary); padding: var(--local-modal-padding); box-sizing: border-box; }
+
+:host(.open) wui-card { transform: translateY(0px); }
+
+wui-card::before { z-index: 1; pointer-events: none; content: &quot;&quot;; position: absolute; inset: 0px; border-radius: clamp(0px, var(--apkt-borderRadius-8), 44px); transition-property: ; transition-duration: ; transition-timing-function: ; transition-behavior: ; transition-delay: var(--apkt-durations-md); will-change: box-shadow; }
+
+:host([data-mobile-fullscreen=&quot;true&quot;]) wui-card::before { border-radius: 0px; }
+
+:host([data-border=&quot;true&quot;]) wui-card::before { box-shadow: inset 0px 0px 0px 4px var(--apkt-tokens-theme-foregroundSecondary); }
+
+:host([data-border=&quot;false&quot;]) wui-card::before { box-shadow: inset 0px 0px 0px 1px var(--apkt-tokens-theme-borderPrimaryDark); }
+
+:host([data-border=&quot;true&quot;]) wui-card { animation-name: ; animation-duration: ; animation-timing-function: ; animation-iteration-count: ; animation-direction: ; animation-play-state: ; animation-fill-mode: backwards, both; animation-delay: var(--apkt-duration-dynamic); }
+
+:host([data-border=&quot;false&quot;]) wui-card { animation-name: ; animation-duration: ; animation-timing-function: ; animation-iteration-count: ; animation-direction: ; animation-play-state: ; animation-fill-mode: backwards, both; animation-delay: 0s; }
+
+:host(.appkit-modal) wui-card { max-width: var(--apkt-modal-width); }
+
+wui-card[shake=&quot;true&quot;] { animation: fade-in var(--apkt-durations-lg) var(--apkt-easings-ease-out-power-2),
+      w3m-shake var(--apkt-durations-xl)
+        var(--apkt-easings-ease-out-power-2); }
+
+wui-flex { overflow: hidden auto; display: flex; align-items: center; justify-content: center; width: 100%; height: 100%; }
+
+@media (max-height: 700px) and (min-width: 431px) {
+  wui-flex { align-items: flex-start; }
+  wui-card { margin: var(--apkt-spacing-6) 0px; }
+}
+
+@media (max-width: 430px) {
+  :host([data-mobile-fullscreen=&quot;true&quot;]) { height: 100dvh; }
+  :host([data-mobile-fullscreen=&quot;true&quot;]) wui-flex { align-items: stretch; }
+  :host([data-mobile-fullscreen=&quot;true&quot;]) wui-card { max-width: 100%; height: 100%; border-radius: 0px; border: medium; }
+  :host(:not([data-mobile-fullscreen=&quot;true&quot;])) wui-flex { align-items: flex-end; }
+  :host(:not([data-mobile-fullscreen=&quot;true&quot;])) wui-card { max-width: 100%; border-bottom: medium; }
+  :host(:not([data-mobile-fullscreen=&quot;true&quot;])) wui-card[data-embedded=&quot;true&quot;] { border-bottom-left-radius: clamp(0px, var(--apkt-borderRadius-8), 44px); border-bottom-right-radius: clamp(0px, var(--apkt-borderRadius-8), 44px); }
+  :host(:not([data-mobile-fullscreen=&quot;true&quot;])) wui-card:not([data-embedded=&quot;true&quot;]) { border-bottom-left-radius: 0px; border-bottom-right-radius: 0px; }
+  wui-card[shake=&quot;true&quot;] { animation: w3m-shake 0.5s var(--apkt-easings-ease-out-power-2); }
+}
+
+@keyframes fade-in {
+  0% { transform: scale(0.99) translateY(4px); }
+  100% { transform: scale(1) translateY(0px); }
+}
+
+@keyframes w3m-shake {
+  0% { transform: scale(1) rotate(0deg); }
+  20% { transform: scale(1) rotate(-1deg); }
+  40% { transform: scale(1) rotate(1.5deg); }
+  60% { transform: scale(1) rotate(-1.5deg); }
+  80% { transform: scale(1) rotate(1deg); }
+  100% { transform: scale(1) rotate(0deg); }
+}
+
+@keyframes card-background-border {
+  0% { background-color: var(--apkt-tokens-theme-backgroundPrimary); }
+  100% { background-color: var(--apkt-tokens-theme-foregroundSecondary); }
+}
+
+@keyframes card-background-default {
+  0% { background-color: var(--apkt-tokens-theme-foregroundSecondary); }
+  100% { background-color: var(--apkt-tokens-theme-backgroundPrimary); }
+}">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="2473c16c0c2f6b5f.css" data-precedence="next">
+  <link rel="stylesheet" href="d118f4326f965a90.css" data-precedence="next">
+  <meta name="next-size-adjust" content="">
+  <title>Slither Pays | Staking &amp; Gaming</title>
+  <meta name="description" content="A plataforma definitiva de Web3 Staking e Arena Gamificada.">
+  <link rel="shortcut icon" href="Isotipo.png">
+  <link rel="icon" href="Isotipo.png">
+  <link rel="apple-touch-icon" href="https://www.poolgames.app/Isotipo.png">
+  <style type="text/css" data-styled-jsx="">
+    .no-arrows input::-webkit-outer-spin-button {
+      -webkit-appearance: none;
+      margin: 0
+    }
+
+    .no-arrows input::-webkit-inner-spin-button {
+      -webkit-appearance: none;
+      margin: 0
+    }
+
+    .no-arrows input[type=number] {
+      -moz-appearance: textfield
+    }
+
+    .custom-scrollbar::-webkit-scrollbar {
+      width: 4px
+    }
+
+    .custom-scrollbar::-webkit-scrollbar-thumb {
+      background: #ffffff0d;
+      border-radius: 10px
+    }
+  </style>
+  <style>
+    @keyframes w3m-shake {
+      0% {
+        transform: scale(1) rotate(0deg);
+      }
+
+      20% {
+        transform: scale(1) rotate(-1deg);
+      }
+
+      40% {
+        transform: scale(1) rotate(1.5deg);
+      }
+
+      60% {
+        transform: scale(1) rotate(-1.5deg);
+      }
+
+      80% {
+        transform: scale(1) rotate(1deg);
+      }
+
+      100% {
+        transform: scale(1) rotate(0deg);
+      }
+    }
+
+    @keyframes w3m-iframe-fade-out {
+      0% {
+        opacity: 1;
+      }
+
+      100% {
+        opacity: 0;
+      }
+    }
+
+    @keyframes w3m-iframe-zoom-in {
+      0% {
+        transform: translateY(50px);
+        opacity: 0;
+      }
+
+      100% {
+        transform: translateY(0px);
+        opacity: 1;
+      }
+    }
+
+    @keyframes w3m-iframe-zoom-in-mobile {
+      0% {
+        transform: scale(0.95);
+        opacity: 0;
+      }
+
+      100% {
+        transform: scale(1);
+        opacity: 1;
+      }
+    }
+
+    :root {
+      --apkt-modal-width: 370px;
+
+      --apkt-visual-size-inherit: inherit;
+      --apkt-visual-size-sm: 40px;
+      --apkt-visual-size-md: 55px;
+      --apkt-visual-size-lg: 80px;
+
+      --apkt-path-network-sm: path('M15.4 2.1a5.21 5.21 0 0 1 5.2 0l11.61 6.7a5.21 5.21 0 0 1 2.61 4.52v13.4c0 1.87-1 3.59-2.6 4.52l-11.61 6.7c-1.62.93-3.6.93-5.22 0l-11.6-6.7a5.21 5.21 0 0 1-2.61-4.51v-13.4c0-1.87 1-3.6 2.6-4.52L15.4 2.1Z'
+        );
+
+      --apkt-path-network-md: path('M43.4605 10.7248L28.0485 1.61089C25.5438 0.129705 22.4562 0.129705 19.9515 1.61088L4.53951 10.7248C2.03626 12.2051 0.5 14.9365 0.5 17.886V36.1139C0.5 39.0635 2.03626 41.7949 4.53951 43.2752L19.9515 52.3891C22.4562 53.8703 25.5438 53.8703 28.0485 52.3891L43.4605 43.2752C45.9637 41.7949 47.5 39.0635 47.5 36.114V17.8861C47.5 14.9365 45.9637 12.2051 43.4605 10.7248Z'
+        );
+
+      --apkt-path-network-lg: path('M78.3244 18.926L50.1808 2.45078C45.7376 -0.150261 40.2624 -0.150262 35.8192 2.45078L7.6756 18.926C3.23322 21.5266 0.5 26.3301 0.5 31.5248V64.4752C0.5 69.6699 3.23322 74.4734 7.6756 77.074L35.8192 93.5492C40.2624 96.1503 45.7376 96.1503 50.1808 93.5492L78.3244 77.074C82.7668 74.4734 85.5 69.6699 85.5 64.4752V31.5248C85.5 26.3301 82.7668 21.5266 78.3244 18.926Z'
+        );
+
+      --apkt-width-network-sm: 36px;
+      --apkt-width-network-md: 48px;
+      --apkt-width-network-lg: 86px;
+
+      --apkt-duration-dynamic: 0ms;
+      --apkt-height-network-sm: 40px;
+      --apkt-height-network-md: 54px;
+      --apkt-height-network-lg: 96px;
+    }
+  </style>
+  <style media="enabled">
+    :root {}
+  </style>
+  <style>
+    :root {}
+  </style>
+  <style>
+    :root {
+      --apkt-colors-black: #202020;
+      --apkt-colors-white: #FFFFFF;
+      --apkt-colors-white010: rgba(255, 255, 255, 0.1);
+      --apkt-colors-accent010: rgba(9, 136, 240, 0.1);
+      --apkt-colors-accent020: rgba(9, 136, 240, 0.2);
+      --apkt-colors-accent030: rgba(9, 136, 240, 0.3);
+      --apkt-colors-accent040: rgba(9, 136, 240, 0.4);
+      --apkt-colors-accent050: rgba(9, 136, 240, 0.5);
+      --apkt-colors-accent060: rgba(9, 136, 240, 0.6);
+      --apkt-colors-accent070: rgba(9, 136, 240, 0.7);
+      --apkt-colors-accent080: rgba(9, 136, 240, 0.8);
+      --apkt-colors-accent090: rgba(9, 136, 240, 0.9);
+      --apkt-colors-accent100: rgba(9, 136, 240, 1.0);
+      --apkt-colors-accentSecondary010: rgba(199, 185, 148, 0.1);
+      --apkt-colors-accentSecondary020: rgba(199, 185, 148, 0.2);
+      --apkt-colors-accentSecondary030: rgba(199, 185, 148, 0.3);
+      --apkt-colors-accentSecondary040: rgba(199, 185, 148, 0.4);
+      --apkt-colors-accentSecondary050: rgba(199, 185, 148, 0.5);
+      --apkt-colors-accentSecondary060: rgba(199, 185, 148, 0.6);
+      --apkt-colors-accentSecondary070: rgba(199, 185, 148, 0.7);
+      --apkt-colors-accentSecondary080: rgba(199, 185, 148, 0.8);
+      --apkt-colors-accentSecondary090: rgba(199, 185, 148, 0.9);
+      --apkt-colors-accentSecondary100: rgba(199, 185, 148, 1.0);
+      --apkt-colors-productWalletKit: #FFB800;
+      --apkt-colors-productAppKit: #FF573B;
+      --apkt-colors-productCloud: #0988F0;
+      --apkt-colors-productDocumentation: #008847;
+      --apkt-colors-neutrals050: #F6F6F6;
+      --apkt-colors-neutrals100: #F3F3F3;
+      --apkt-colors-neutrals200: #E9E9E9;
+      --apkt-colors-neutrals300: #D0D0D0;
+      --apkt-colors-neutrals400: #BBB;
+      --apkt-colors-neutrals500: #9A9A9A;
+      --apkt-colors-neutrals600: #6C6C6C;
+      --apkt-colors-neutrals700: #4F4F4F;
+      --apkt-colors-neutrals800: #363636;
+      --apkt-colors-neutrals900: #2A2A2A;
+      --apkt-colors-neutrals1000: #252525;
+      --apkt-colors-semanticSuccess010: rgba(48, 164, 107, 0.1);
+      --apkt-colors-semanticSuccess020: rgba(48, 164, 107, 0.2);
+      --apkt-colors-semanticSuccess030: rgba(48, 164, 107, 0.3);
+      --apkt-colors-semanticSuccess040: rgba(48, 164, 107, 0.4);
+      --apkt-colors-semanticSuccess050: rgba(48, 164, 107, 0.5);
+      --apkt-colors-semanticSuccess060: rgba(48, 164, 107, 0.6);
+      --apkt-colors-semanticSuccess070: rgba(48, 164, 107, 0.7);
+      --apkt-colors-semanticSuccess080: rgba(48, 164, 107, 0.8);
+      --apkt-colors-semanticSuccess090: rgba(48, 164, 107, 0.9);
+      --apkt-colors-semanticSuccess100: rgba(48, 164, 107, 1.0);
+      --apkt-colors-semanticError010: rgba(223, 74, 52, 0.1);
+      --apkt-colors-semanticError020: rgba(223, 74, 52, 0.2);
+      --apkt-colors-semanticError030: rgba(223, 74, 52, 0.3);
+      --apkt-colors-semanticError040: rgba(223, 74, 52, 0.4);
+      --apkt-colors-semanticError050: rgba(223, 74, 52, 0.5);
+      --apkt-colors-semanticError060: rgba(223, 74, 52, 0.6);
+      --apkt-colors-semanticError070: rgba(223, 74, 52, 0.7);
+      --apkt-colors-semanticError080: rgba(223, 74, 52, 0.8);
+      --apkt-colors-semanticError090: rgba(223, 74, 52, 0.9);
+      --apkt-colors-semanticError100: rgba(223, 74, 52, 1.0);
+      --apkt-colors-semanticWarning010: rgba(243, 161, 63, 0.1);
+      --apkt-colors-semanticWarning020: rgba(243, 161, 63, 0.2);
+      --apkt-colors-semanticWarning030: rgba(243, 161, 63, 0.3);
+      --apkt-colors-semanticWarning040: rgba(243, 161, 63, 0.4);
+      --apkt-colors-semanticWarning050: rgba(243, 161, 63, 0.5);
+      --apkt-colors-semanticWarning060: rgba(243, 161, 63, 0.6);
+      --apkt-colors-semanticWarning070: rgba(243, 161, 63, 0.7);
+      --apkt-colors-semanticWarning080: rgba(243, 161, 63, 0.8);
+      --apkt-colors-semanticWarning090: rgba(243, 161, 63, 0.9);
+      --apkt-colors-semanticWarning100: rgba(243, 161, 63, 1.0);
+      --apkt-fontFamily-regular: Inter, sans-serif;
+      --apkt-fontFamily-mono: KHTekaMono;
+      --apkt-fontWeight-regular: 400;
+      --apkt-fontWeight-medium: 500;
+      --apkt-textSize-h1: 50px;
+      --apkt-textSize-h2: 44px;
+      --apkt-textSize-h3: 38px;
+      --apkt-textSize-h4: 32px;
+      --apkt-textSize-h5: 26px;
+      --apkt-textSize-h6: 20px;
+      --apkt-textSize-large: 16px;
+      --apkt-textSize-medium: 14px;
+      --apkt-textSize-small: 12px;
+      --apkt-typography-h1-regular-mono-lineHeight: 50px;
+      --apkt-typography-h1-regular-mono-letterSpacing: -3px;
+      --apkt-typography-h1-regular-lineHeight: 50px;
+      --apkt-typography-h1-regular-letterSpacing: -1px;
+      --apkt-typography-h1-medium-lineHeight: 50px;
+      --apkt-typography-h1-medium-letterSpacing: -0.84px;
+      --apkt-typography-h2-regular-mono-lineHeight: 44px;
+      --apkt-typography-h2-regular-mono-letterSpacing: -2.64px;
+      --apkt-typography-h2-regular-lineHeight: 44px;
+      --apkt-typography-h2-regular-letterSpacing: -0.88px;
+      --apkt-typography-h2-medium-lineHeight: 44px;
+      --apkt-typography-h2-medium-letterSpacing: -0.88px;
+      --apkt-typography-h3-regular-mono-lineHeight: 38px;
+      --apkt-typography-h3-regular-mono-letterSpacing: -2.28px;
+      --apkt-typography-h3-regular-lineHeight: 38px;
+      --apkt-typography-h3-regular-letterSpacing: -0.76px;
+      --apkt-typography-h3-medium-lineHeight: 38px;
+      --apkt-typography-h3-medium-letterSpacing: -0.76px;
+      --apkt-typography-h4-regular-mono-lineHeight: 32px;
+      --apkt-typography-h4-regular-mono-letterSpacing: -1.92px;
+      --apkt-typography-h4-regular-lineHeight: 32px;
+      --apkt-typography-h4-regular-letterSpacing: -0.32px;
+      --apkt-typography-h4-medium-lineHeight: 32px;
+      --apkt-typography-h4-medium-letterSpacing: -0.32px;
+      --apkt-typography-h5-regular-mono-lineHeight: 26px;
+      --apkt-typography-h5-regular-mono-letterSpacing: -1.56px;
+      --apkt-typography-h5-regular-lineHeight: 26px;
+      --apkt-typography-h5-regular-letterSpacing: -0.26px;
+      --apkt-typography-h5-medium-lineHeight: 26px;
+      --apkt-typography-h5-medium-letterSpacing: -0.26px;
+      --apkt-typography-h6-regular-mono-lineHeight: 20px;
+      --apkt-typography-h6-regular-mono-letterSpacing: -1.2px;
+      --apkt-typography-h6-regular-lineHeight: 20px;
+      --apkt-typography-h6-regular-letterSpacing: -0.6px;
+      --apkt-typography-h6-medium-lineHeight: 20px;
+      --apkt-typography-h6-medium-letterSpacing: -0.6px;
+      --apkt-typography-lg-regular-mono-lineHeight: 16px;
+      --apkt-typography-lg-regular-mono-letterSpacing: -0.96px;
+      --apkt-typography-lg-regular-lineHeight: 18px;
+      --apkt-typography-lg-regular-letterSpacing: -0.16px;
+      --apkt-typography-lg-medium-lineHeight: 18px;
+      --apkt-typography-lg-medium-letterSpacing: -0.16px;
+      --apkt-typography-md-regular-mono-lineHeight: 14px;
+      --apkt-typography-md-regular-mono-letterSpacing: -0.84px;
+      --apkt-typography-md-regular-lineHeight: 16px;
+      --apkt-typography-md-regular-letterSpacing: -0.14px;
+      --apkt-typography-md-medium-lineHeight: 16px;
+      --apkt-typography-md-medium-letterSpacing: -0.14px;
+      --apkt-typography-sm-regular-mono-lineHeight: 12px;
+      --apkt-typography-sm-regular-mono-letterSpacing: -0.72px;
+      --apkt-typography-sm-regular-lineHeight: 14px;
+      --apkt-typography-sm-regular-letterSpacing: -0.12px;
+      --apkt-typography-sm-medium-lineHeight: 14px;
+      --apkt-typography-sm-medium-letterSpacing: -0.12px;
+      --apkt-tokens-core-backgroundAccentPrimary: color-mix(in srgb, #5a1d07 20%, var(--apkt-tokens-core-backgroundAccentPrimary-base));
+      --apkt-tokens-core-backgroundAccentCertified: color-mix(in srgb, #5a1d07 20%, #C7B994);
+      --apkt-tokens-core-backgroundWalletKit: color-mix(in srgb, #5a1d07 20%, #FFB800);
+      --apkt-tokens-core-backgroundAppKit: color-mix(in srgb, #5a1d07 20%, #FF573B);
+      --apkt-tokens-core-backgroundCloud: color-mix(in srgb, #5a1d07 20%, #0988F0);
+      --apkt-tokens-core-backgroundDocumentation: color-mix(in srgb, #5a1d07 20%, #008847);
+      --apkt-tokens-core-backgroundSuccess: color-mix(in srgb, #5a1d07 20%, rgba(48, 164, 107, 0.20));
+      --apkt-tokens-core-backgroundError: color-mix(in srgb, #5a1d07 20%, rgba(223, 74, 52, 0.20));
+      --apkt-tokens-core-backgroundWarning: color-mix(in srgb, #5a1d07 20%, rgba(243, 161, 63, 0.20));
+      --apkt-tokens-core-textAccentPrimary: color-mix(in srgb, #5a1d07 20%, #2b0d03);
+      --apkt-tokens-core-textAccentCertified: color-mix(in srgb, #5a1d07 20%, #C7B994);
+      --apkt-tokens-core-textWalletKit: color-mix(in srgb, #5a1d07 20%, #FFB800);
+      --apkt-tokens-core-textAppKit: color-mix(in srgb, #5a1d07 20%, #FF573B);
+      --apkt-tokens-core-textCloud: color-mix(in srgb, #5a1d07 20%, #0988F0);
+      --apkt-tokens-core-textDocumentation: color-mix(in srgb, #5a1d07 20%, #008847);
+      --apkt-tokens-core-textSuccess: color-mix(in srgb, #5a1d07 20%, #30A46B);
+      --apkt-tokens-core-textError: color-mix(in srgb, #5a1d07 20%, #DF4A34);
+      --apkt-tokens-core-textWarning: color-mix(in srgb, #5a1d07 20%, #F3A13F);
+      --apkt-tokens-core-borderAccentPrimary: color-mix(in srgb, #5a1d07 20%, #2b0d03);
+      --apkt-tokens-core-borderSecondary: color-mix(in srgb, #5a1d07 20%, #C7B994);
+      --apkt-tokens-core-borderSuccess: color-mix(in srgb, #5a1d07 20%, #30A46B);
+      --apkt-tokens-core-borderError: color-mix(in srgb, #5a1d07 20%, #DF4A34);
+      --apkt-tokens-core-borderWarning: color-mix(in srgb, #5a1d07 20%, #F3A13F);
+      --apkt-tokens-core-foregroundAccent010: color-mix(in srgb, #5a1d07 20%, rgba(9, 136, 240, 0.1));
+      --apkt-tokens-core-foregroundAccent020: color-mix(in srgb, #5a1d07 20%, rgba(9, 136, 240, 0.2));
+      --apkt-tokens-core-foregroundAccent040: color-mix(in srgb, #5a1d07 20%, rgba(9, 136, 240, 0.4));
+      --apkt-tokens-core-foregroundAccent060: color-mix(in srgb, #5a1d07 20%, rgba(9, 136, 240, 0.6));
+      --apkt-tokens-core-foregroundSecondary020: color-mix(in srgb, #5a1d07 20%, rgba(199, 185, 148, 0.2));
+      --apkt-tokens-core-foregroundSecondary040: color-mix(in srgb, #5a1d07 20%, rgba(199, 185, 148, 0.4));
+      --apkt-tokens-core-foregroundSecondary060: color-mix(in srgb, #5a1d07 20%, rgba(199, 185, 148, 0.6));
+      --apkt-tokens-core-iconAccentPrimary: color-mix(in srgb, #5a1d07 20%, #2b0d03);
+      --apkt-tokens-core-iconAccentCertified: color-mix(in srgb, #5a1d07 20%, #C7B994);
+      --apkt-tokens-core-iconSuccess: color-mix(in srgb, #5a1d07 20%, #30A46B);
+      --apkt-tokens-core-iconError: color-mix(in srgb, #5a1d07 20%, #DF4A34);
+      --apkt-tokens-core-iconWarning: color-mix(in srgb, #5a1d07 20%, #F3A13F);
+      --apkt-tokens-core-glass010: rgba(255, 255, 255, 0.1);
+      --apkt-tokens-core-zIndex: 9999;
+      --apkt-tokens-theme-overlay: color-mix(in srgb, #5a1d07 20%, rgba(0, 0, 0, 0.50));
+      --apkt-tokens-theme-backgroundPrimary: color-mix(in srgb, #5a1d07 20%, var(--apkt-tokens-theme-backgroundPrimary-base));
+      --apkt-tokens-theme-backgroundInvert: color-mix(in srgb, #5a1d07 20%, #FFFFFF);
+      --apkt-tokens-theme-textPrimary: color-mix(in srgb, #5a1d07 20%, #FFFFFF);
+      --apkt-tokens-theme-textSecondary: color-mix(in srgb, #5a1d07 20%, #9A9A9A);
+      --apkt-tokens-theme-textTertiary: color-mix(in srgb, #5a1d07 20%, #BBBBBB);
+      --apkt-tokens-theme-textInvert: color-mix(in srgb, #5a1d07 20%, #202020);
+      --apkt-tokens-theme-borderPrimary: color-mix(in srgb, #5a1d07 20%, #2A2A2A);
+      --apkt-tokens-theme-borderPrimaryDark: color-mix(in srgb, #5a1d07 20%, #363636);
+      --apkt-tokens-theme-borderSecondary: color-mix(in srgb, #5a1d07 20%, #4F4F4F);
+      --apkt-tokens-theme-foregroundPrimary: color-mix(in srgb, #5a1d07 20%, #252525);
+      --apkt-tokens-theme-foregroundSecondary: color-mix(in srgb, #5a1d07 20%, #2A2A2A);
+      --apkt-tokens-theme-foregroundTertiary: color-mix(in srgb, #5a1d07 20%, #363636);
+      --apkt-tokens-theme-iconDefault: color-mix(in srgb, #5a1d07 20%, #9A9A9A);
+      --apkt-tokens-theme-iconInverse: color-mix(in srgb, #5a1d07 20%, #FFFFFF);
+      --apkt-borderRadius-1: 10px;
+      --apkt-borderRadius-2: 20px;
+      --apkt-borderRadius-3: 30px;
+      --apkt-borderRadius-4: 40px;
+      --apkt-borderRadius-5: 50px;
+      --apkt-borderRadius-6: 60px;
+      --apkt-borderRadius-8: 80px;
+      --apkt-borderRadius-10: 10px;
+      --apkt-borderRadius-16: 160px;
+      --apkt-borderRadius-20: 200px;
+      --apkt-borderRadius-32: 320px;
+      --apkt-borderRadius-64: 640px;
+      --apkt-borderRadius-128: 1280px;
+      --apkt-borderRadius-round: 9999px;
+      --apkt-spacing-0: 0px;
+      --apkt-spacing-1: 4px;
+      --apkt-spacing-2: 8px;
+      --apkt-spacing-3: 12px;
+      --apkt-spacing-4: 16px;
+      --apkt-spacing-5: 20px;
+      --apkt-spacing-6: 24px;
+      --apkt-spacing-7: 28px;
+      --apkt-spacing-8: 32px;
+      --apkt-spacing-9: 36px;
+      --apkt-spacing-10: 40px;
+      --apkt-spacing-12: 48px;
+      --apkt-spacing-14: 56px;
+      --apkt-spacing-16: 64px;
+      --apkt-spacing-20: 80px;
+      --apkt-spacing-32: 128px;
+      --apkt-spacing-64: 256px;
+      --apkt-spacing-01: 2px;
+      --apkt-durations-xl: 400ms;
+      --apkt-durations-lg: 200ms;
+      --apkt-durations-md: 125ms;
+      --apkt-durations-sm: 75ms;
+      --apkt-easings-ease-out-power-2: cubic-bezier(0.23, 0.09, 0.08, 1.13);
+      --apkt-easings-ease-out-power-1: cubic-bezier(0.12, 0.04, 0.2, 1.06);
+      --apkt-easings-ease-in-power-2: cubic-bezier(0.92, -0.13, 0.77, 0.91);
+      --apkt-easings-ease-in-power-1: cubic-bezier(0.88, -0.06, 0.8, 0.96);
+      --apkt-easings-ease-inout-power-2: cubic-bezier(0.77, 0.09, 0.23, 1.13);
+      --apkt-easings-ease-inout-power-1: cubic-bezier(0.88, 0.04, 0.12, 1.06);
+      --apkt-tokens-theme-backgroundPrimary-base: #202020;
+      --apkt-tokens-core-backgroundAccentPrimary-base: #0988F0;
+      --w3m-font-family: Inter, sans-serif;
+      --w3m-accent: #2b0d03;
+      --w3m-color-mix: #5a1d07;
+      --w3m-color-mix-strength: 20%;
+      --w3m-font-size-master: 10px;
+      --w3m-border-radius-master: 10px;
+    }
+  </style>
+  <script
+    data-scrapbook-elem="custom-elements-loader">(function (names) { if (!customElements) { return; } for (const name of names) { customElements.define(name, class CustomElement extends HTMLElement { }); } })(["mlc-auabcgummwym", "next-route-announcer", "w3m-modal"])</script>
+</head>
+
+<body class="geist_a71539c9-module__T19VSG__variable geist_mono_8d43a2aa-module__8Li5zG__variable antialiased">
+  <div hidden=""><!--$--><!--/$--></div>
+  <main class="min-h-screen bg-[#0a0a0a] text-white">
+    <div class="min-h-screen bg-[#050505] text-white overflow-hidden relative" style="opacity: 1;">
+      <div class="fixed inset-0 bg-[#050507] overflow-hidden pointer-events-none z-0">
+        <div class="absolute inset-[-15%] opacity-[0.12]" style="transform: none;">
+          <div class="w-full h-full"
+            style="background-image: url(&quot;5606535619e651fdc7d6c40e19747ee2c5d9d992.svg&quot;); background-size: 60px 105px;">
+          </div>
+        </div>
+        <div class="absolute inset-0">
+          <div class="absolute -top-[20%] -left-[10%] w-[40vw] h-[40vw] bg-purple-600/35 blur-[150px] rounded-full">
+          </div>
+          <div class="absolute -bottom-[10%] -right-[10%] w-[40vw] h-[40vw] bg-blue-600/35 blur-[150px] rounded-full">
+          </div>
+        </div><svg viewBox="0 0 100 100"
+          class="absolute inset-0 w-full h-full overflow-visible pointer-events-none opacity-[0.15]"
+          style="opacity: 0.0214515;">
+          <path d="M -20,35.655606995557044 C 25,46.47761901395158 75,44.009981029758855 120,41.87742002707146"
+            fill="none" stroke="#A855F7" stroke-width="0.5" stroke-linecap="round"
+            stroke-dasharray="0.008870000000000022 1" pathLength="1" stroke-dashoffset="-0.9024299999999997"></path>
+        </svg><svg viewBox="0 0 100 100"
+          class="absolute inset-0 w-full h-full overflow-visible pointer-events-none opacity-[0.15]"
+          style="opacity: 0.0338032;">
+          <path d="M -20,3.5832559076177772 C 25,13.655752152405983 75,-6.095377761741977 120,6.51601457123976"
+            fill="none" stroke="#06B6D4" stroke-width="0.5" stroke-linecap="round"
+            stroke-dasharray="0.15886999999999998 1" pathLength="1" stroke-dashoffset="0.7475699999999998"></path>
+        </svg><svg viewBox="0 0 100 100"
+          class="absolute inset-0 w-full h-full overflow-visible pointer-events-none opacity-[0.15]"
+          style="opacity: 0.128549;">
+          <path d="M -20,21.9352753462303 C 25,10.232961048672891 75,22.774158417698324 120,23.69548175718663"
+            fill="none" stroke="#A855F7" stroke-width="0.5" stroke-linecap="round"
+            stroke-dasharray="0.10886999999999998 1" pathLength="1" stroke-dashoffset="0.1975699999999998"></path>
+        </svg>
+        <div class="absolute inset-0" style="transform: none;">
+          <div class="absolute w-1.5 h-1.5 rounded-full"
+            style="top: 61.2065%; left: 92.9874%; background-color: rgb(168, 85, 247); box-shadow: rgb(168, 85, 247) 0px 0px 12px; transform: scale(1.09634);">
+          </div>
+          <div class="absolute w-1.5 h-1.5 rounded-full"
+            style="top: 87.0576%; left: 68.9809%; background-color: rgb(6, 182, 212); box-shadow: rgb(6, 182, 212) 0px 0px 12px; transform: scale(1.00483);">
+          </div>
+          <div class="absolute w-1.5 h-1.5 rounded-full"
+            style="top: 7.62537%; left: 73.3244%; background-color: rgb(168, 85, 247); box-shadow: rgb(168, 85, 247) 0px 0px 12px; transform: scale(1.1991);">
+          </div>
+          <div class="absolute w-1.5 h-1.5 rounded-full"
+            style="top: 75.5424%; left: 58.3829%; background-color: rgb(6, 182, 212); box-shadow: rgb(6, 182, 212) 0px 0px 12px; transform: scale(1.18104);">
+          </div>
+          <div class="absolute w-1.5 h-1.5 rounded-full"
+            style="top: 95.069%; left: 70.981%; background-color: rgb(168, 85, 247); box-shadow: rgb(168, 85, 247) 0px 0px 12px; transform: scale(1.06889);">
+          </div>
+          <div class="absolute w-1.5 h-1.5 rounded-full"
+            style="top: 22.6555%; left: 32.4805%; background-color: rgb(6, 182, 212); box-shadow: rgb(6, 182, 212) 0px 0px 12px; transform: scale(0.807589);">
+          </div>
+          <div class="absolute w-1.5 h-1.5 rounded-full"
+            style="top: 46.0876%; left: 12.6864%; background-color: rgb(168, 85, 247); box-shadow: rgb(168, 85, 247) 0px 0px 12px; transform: scale(0.9267);">
+          </div>
+          <div class="absolute w-1.5 h-1.5 rounded-full"
+            style="top: 31.9713%; left: 16.1207%; background-color: rgb(6, 182, 212); box-shadow: rgb(6, 182, 212) 0px 0px 12px; transform: scale(1.06472);">
+          </div>
+          <div class="absolute w-1.5 h-1.5 rounded-full"
+            style="top: 77.7125%; left: 56.8965%; background-color: rgb(168, 85, 247); box-shadow: rgb(168, 85, 247) 0px 0px 12px; transform: scale(0.950795);">
+          </div>
+          <div class="absolute w-1.5 h-1.5 rounded-full"
+            style="top: 83.7996%; left: 37.0638%; background-color: rgb(6, 182, 212); box-shadow: rgb(6, 182, 212) 0px 0px 12px; transform: scale(1.06192);">
+          </div>
+          <div class="absolute w-1.5 h-1.5 rounded-full"
+            style="top: 67.4741%; left: 73.8107%; background-color: rgb(168, 85, 247); box-shadow: rgb(168, 85, 247) 0px 0px 12px; transform: scale(1.09893);">
+          </div>
+          <div class="absolute w-1.5 h-1.5 rounded-full"
+            style="top: 75.8721%; left: 15.6359%; background-color: rgb(6, 182, 212); box-shadow: rgb(6, 182, 212) 0px 0px 12px; transform: scale(0.802324);">
+          </div>
+        </div>
+        <div
+          class="fixed inset-0 pointer-events-none bg-[radial-gradient(circle_at_center,transparent_80%,rgba(0,0,0,0.9)_100%)]">
+        </div>
+      </div>
+      <div class="jsx-c08f2ff80ea7a750 relative z-10 lg:max-w-[86%] max-w-[98%] mx-auto px-6 py-12">
+        <header
+          class="mb-8 md:mb-16 flex flex-col md:flex-row md:items-center justify-between border-b border-white/10 pb-6 pt-4 relative z-[100] gap-6">
+          <div class="flex items-center justify-between md:justify-start w-full md:w-auto gap-4">
+            <div class="flex items-center gap-3"><button
+                class="md:hidden p-2.5 rounded-xl bg-cyan-500/10 border border-cyan-500/30 text-cyan-400 active:scale-90 transition-all"><svg
+                  xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.5"
+                  stroke="currentColor" class="w-6 h-6">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"></path>
+                </svg></button>
+              <div style="opacity: 1; transform: none;">
+                <div class="relative w-[120px] md:w-[240px] h-[35px] md:h-[45px]"><img alt="PoolGames Logo"
+                    decoding="async" data-nimg="fill" class="object-contain"
+                    style="position: absolute; height: 100%; width: 100%; inset: 0px; color: transparent;" sizes="100vw"
+                    srcset="PoolGames-5.png 640w, PoolGames-4.png 750w, PoolGames-6.png 828w, PoolGames.png 1080w, PoolGames-7.png 1200w, PoolGames-2.png 1920w, PoolGames-3.png 2048w, PoolGames-1.png 3840w"
+                    src="PoolGames-1.png"></div>
+              </div>
+            </div>
+            <nav class="hidden lg:flex gap-6 ml-8"><button
+                class="uppercase text-[11px] font-black transition-all tracking-[0.15em] text-cyan-400 drop-shadow-[0_0_8px_rgba(34,211,238,0.8)]">Dashboard</button>
+              <button
+                class="uppercase text-[11px] font-black transition-all tracking-[0.15em] text-white/50 hover:text-cyan-400">NFT</button>
+          </div>
+          <button
+            class="uppercase text-[11px] font-black transition-all tracking-[0.15em] text-white/50 hover:text-cyan-400">Members</button><a
+            href="wallet.html" target="_blank" rel="noopener noreferrer"
+            class="uppercase text-[11px] font-black transition-all tracking-[0.15em] text-white/50 hover:text-cyan-400">Contract</a><a>
+            <div href="" target="_blank" rel="noopener noreferrer"
+              class="uppercase text-[11px] font-black transition-all tracking-[0.15em] text-white/50 hover:text-cyan-400">
+              Telegram
+          </a>
+          </nav>
+      </div>
+      <div
+        class="flex flex-row items-center justify-center md:justify-end w-full md:w-auto gap-4 md:gap-6 bg-white/[0.03] md:bg-transparent p-3 md:p-0 rounded-2xl border border-white/5 md:border-none">
+        <div class="flex items-center"><button
+            class="relative group overflow-hidden px-6 py-2 md:py-2.5 rounded-xl transition-all duration-300 min-w-[160px]"
+            tabindex="0">
+            <div
+              class="absolute inset-0 bg-gradient-to-r from-cyan-500 via-purple-600 to-blue-500 opacity-80 group-hover:opacity-100 transition-opacity duration-500">
+            </div>
+            <div
+              class="absolute inset-[1px] bg-[#0a0a0a]/90 rounded-[11px] z-10 transition-colors group-hover:bg-black/60">
+            </div>
+            <div
+              class="absolute inset-0 bg-gradient-to-r from-cyan-400 to-purple-600 blur-md opacity-0 group-hover:opacity-40 transition-opacity duration-500">
+            </div>
+            <div class="relative z-20 flex items-center justify-center gap-3">
+              <div class="flex flex-col items-start"><a href="wallet.html"><span
+                    class="text-[8px] md:text-[9px] font-black uppercase tracking-[0.2em] text-cyan-400 leading-none mb-1 group-hover:text-white transition-colors">Web3
+                    Access</span><span
+                    class="text-xs md:text-sm font-black uppercase italic tracking-tighter text-white">Connect
+                    Wallet</span></div><a>
+                <div class="bg-white/5 p-1.5 rounded-lg group-hover:bg-cyan-500/20 transition-colors"><svg
+                    xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"
+                    class="w-4 h-4 text-cyan-400 group-hover:scale-110 transition-transform">
+                    <path
+                      d="M11 7V13H13V7H11ZM11 15V17H13V15H11ZM12 2C6.48 2 2 6.48 2 12C2 17.52 6.48 22 12 22C17.52 22 22 17.52 22 12C22 6.48 17.52 2 12 2ZM12 20C7.59 20 4 16.41 4 12C4 7.59 7.59 4 12 4C16.41 4 20 7.59 20 12C20 16.41 16.41 20 12 20Z">
+                    </path>
+                  </svg></div>
+            </div>
+            <div
+              class="absolute top-0 -inset-full h-full w-1/2 z-30 block transform -skew-x-12 bg-gradient-to-r from-transparent via-white/10 to-transparent group-hover:animate-[shimmer_1.5s_infinite]">
+            </div>
+          </button></div>
+      </div>
+      </header>
+      <div class="jsx-c08f2ff80ea7a750 grid grid-cols-1 lg:grid-cols-2 gap-10 items-stretch">
+        <section
+          class="card-elegant bg-black/40 backdrop-blur-2xl border border-purple-500/30 rounded-3xl p-10 flex flex-col hover:border-purple-400/60 transition-all duration-300 shadow-[0_0_60px_rgba(147,51,234,0.25),inset_0_0_60px_rgba(147,51,234,0.05)]"
+          style="opacity: 1; transform: none;">
+          <div class="jsx-c08f2ff80ea7a750 flex-1">
+            <div
+              class="jsx-c08f2ff80ea7a750 flex justify-between items-center mb-10 pb-4 border-b border-purple-500/20">
+              <h2 class="jsx-c08f2ff80ea7a750 text-3xl font-black italic uppercase flex items-center gap-4"><img
+                  alt="Staking Icon" loading="lazy" width="38" height="38" decoding="async" data-nimg="1"
+                  style="color: transparent;" srcset="Isotipo-2.png 1x, Isotipo-1.png 2x" src="Isotipo-1.png">Staking
+                Hub</h2>
+              <div class="jsx-c08f2ff80ea7a750 flex items-center gap-2"><span
+                  class="jsx-c08f2ff80ea7a750 w-2 h-2 bg-green-400 rounded-full animate-pulse"></span>
+                <p class="jsx-c08f2ff80ea7a750 text-xs text-green-400 font-bold uppercase tracking-tighter">System
+                  Online</p>
+              </div>
+            </div>
+            <div class="jsx-c08f2ff80ea7a750 space-y-4">
+              <div class="jsx-c08f2ff80ea7a750">
+                <div class="jsx-c08f2ff80ea7a750 flex justify-between items-end mb-4 px-1"><label
+                    class="jsx-c08f2ff80ea7a750 text-xs font-black text-white/50 uppercase tracking-[0.2em]">Amount to
+                    Lock</label>
+                  <div class="jsx-c08f2ff80ea7a750 flex gap-2"><button
+                      class="jsx-c08f2ff80ea7a750 text-[10px] font-black bg-purple-600/20 hover:bg-purple-600/40 border border-purple-500/40 px-2 py-1 rounded transition-all duration-200">+10</button><button
+                      class="jsx-c08f2ff80ea7a750 text-[10px] font-black bg-purple-600/20 hover:bg-purple-600/40 border border-purple-500/40 px-2 py-1 rounded transition-all duration-200">+100</button><button
+                      class="jsx-c08f2ff80ea7a750 text-[10px] font-black bg-purple-600/20 hover:bg-purple-600/40 border border-purple-500/40 px-2 py-1 rounded transition-all duration-200">+1000</button>
+                  </div>
+                </div>
+                <div class="jsx-c08f2ff80ea7a750 relative group no-arrows">
+                  <div
+                    class="jsx-c08f2ff80ea7a750 absolute inset-0 bg-gradient-to-r from-purple-600/20 to-cyan-600/20 rounded-2xl blur-lg -z-10 opacity-0 group-focus-within:opacity-100 transition-opacity duration-300">
+                  </div><input placeholder="0.00"
+                    class="jsx-c08f2ff80ea7a750 w-full bg-black/50 backdrop-blur-sm border-2 border-purple-500/30 hover:border-purple-400/50 rounded-2xl py-6 px-8 text-4xl font-black focus:outline-none focus:border-purple-400 focus:ring-2 focus:ring-purple-500/20 transition-all placeholder:text-white/10 appearance-none"
+                    type="number" value=""><button
+                    class="jsx-c08f2ff80ea7a750 absolute right-4 top-1/2 -translate-y-1/2 bg-gradient-to-r from-purple-600/40 to-cyan-600/40 hover:from-purple-600/60 hover:to-cyan-600/60 border border-purple-400/50 hover:border-purple-300 px-4 py-2 rounded-lg text-purple-300 hover:text-purple-100 font-black text-xs transition-all duration-200 shadow-[0_0_15px_rgba(147,51,234,0.2)]">MAX</button>
+                </div>
+              </div>
+              <div class="jsx-c08f2ff80ea7a750">
+                <div class="jsx-c08f2ff80ea7a750 grid grid-cols-3 sm:grid-cols-6 gap-3"><button
+                    class="jsx-c08f2ff80ea7a750 py-3 px-1 rounded-xl font-black transition-all border-2 text-sm bg-purple-950/30 border-purple-500/30 text-white/40 hover:border-purple-400/50 hover:text-white/60 hover:bg-purple-900/20">1D</button><button
+                    class="jsx-c08f2ff80ea7a750 py-3 px-1 rounded-xl font-black transition-all border-2 text-sm bg-purple-950/30 border-purple-500/30 text-white/40 hover:border-purple-400/50 hover:text-white/60 hover:bg-purple-900/20">5D</button><button
+                    class="jsx-c08f2ff80ea7a750 py-3 px-1 rounded-xl font-black transition-all border-2 text-sm bg-purple-950/30 border-purple-500/30 text-white/40 hover:border-purple-400/50 hover:text-white/60 hover:bg-purple-900/20">10D</button><button
+                    class="jsx-c08f2ff80ea7a750 py-3 px-1 rounded-xl font-black transition-all border-2 text-sm bg-purple-950/30 border-purple-500/30 text-white/40 hover:border-purple-400/50 hover:text-white/60 hover:bg-purple-900/20">20D</button><button
+                    class="jsx-c08f2ff80ea7a750 py-3 px-1 rounded-xl font-black transition-all border-2 text-sm bg-purple-950/30 border-purple-500/30 text-white/40 hover:border-purple-400/50 hover:text-white/60 hover:bg-purple-900/20">90D</button><button
+                    class="jsx-c08f2ff80ea7a750 py-3 px-1 rounded-xl font-black transition-all border-2 text-sm bg-purple-950/30 border-purple-500/30 text-white/40 hover:border-purple-400/50 hover:text-white/60 hover:bg-purple-900/20">360D</button>
+                </div>
+              </div>
+              <div class="jsx-c08f2ff80ea7a750 grid grid-cols-1 gap-4 pt-4">
+                <div
+                  class="jsx-c08f2ff80ea7a750 bg-gradient-to-r from-purple-600/20 via-purple-600/10 to-transparent p-4 rounded-2xl border border-purple-500/30 hover:border-purple-400/50 backdrop-blur-sm transition-all duration-200 flex justify-between items-center">
+                  <div class="jsx-c08f2ff80ea7a750">
+                    <p class="jsx-c08f2ff80ea7a750 text-[10px] uppercase font-black text-white/50 mb-2 tracking-widest">
+                      Est. Profit</p>
+                    <p class="jsx-c08f2ff80ea7a750 text-2xl font-black text-emerald-400">+0.00</p>
+                    <p class="jsx-c08f2ff80ea7a750 text-[10px] text-emerald-500/70 font-bold mt-1">0% APY</p>
+                  </div>
+                </div>
+                <div
+                  class="jsx-c08f2ff80ea7a750 bg-gradient-to-r from-cyan-600/20 via-cyan-600/10 to-transparent p-4 rounded-2xl border border-cyan-500/30 hover:border-cyan-400/50 backdrop-blur-sm transition-all duration-200">
+                  <p class="jsx-c08f2ff80ea7a750 text-[10px] uppercase font-black text-white/50 mb-2 tracking-widest">
+                    Total Return</p>
+                  <p class="jsx-c08f2ff80ea7a750 text-2xl font-black text-cyan-400">0.00</p>
+                  <p class="jsx-c08f2ff80ea7a750 text-[10px] text-cyan-500/70 font-bold mt-1">USDC</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <button onclick="window.location.href='wallet.html'"
+class="cursor-pointer w-full bg-gradient-to-r from-purple-600 via-blue-600 to-cyan-600 py-4 px-6 rounded-2xl font-black uppercase tracking-[0.2em] text-xl shadow-[0_20px_50px_rgba(147,51,234,0.5)] transition-all duration-300 border border-purple-300/20">
+Start Staking
+</button>
+
+<button onclick="window.location.href='wallet.html'"
+class="mt-4 cursor-pointer w-full bg-gradient-to-r from-purple-600 via-blue-600 to-cyan-600 py-4 px-6 rounded-2xl font-black uppercase tracking-[0.2em] text-xl shadow-[0_20px_50px_rgba(147,51,234,0.5)] transition-all duration-300 border border-purple-300/20">
+Withdraw
+</button>
+        </section>
+        <section class="flex flex-col gap-6" style="opacity: 1; transform: none;">
+          <div
+            class="jsx-c08f2ff80ea7a750 bg-[#0a0a0c] rounded-3xl hover:border-1 hover:border-purple-500 transition-all duration-700 border-white/10 p-10 flex flex-col justify-end relative overflow-hidden h-[320px] shrink-0 group">
+            <div
+              style="background-image: url(&quot;SlitherPays%20-%20Capa%20520x320.png&quot;); background-size: contain; background-position: center center; background-repeat: no-repeat;"
+              class="jsx-c08f2ff80ea7a750 absolute inset-0 opacity-30 hover:grayscale-0  transition-all duration-700 scale-90 group-hover:scale-100">
+            </div>
+            <div
+              class="absolute -right-10 -top-10 w-[350px] h-[350px] pointer-events-none z-0 drop-shadow-[0_0_30px_rgba(168,85,247,0.4)]"
+              style="background-image: url(&quot;SlitherPays%20-%20Mascote.png&quot;); background-size: contain; background-position: center center; background-repeat: no-repeat; opacity: 1; transform: none;">
+            </div>
+            <div
+              class="jsx-c08f2ff80ea7a750 absolute inset-0 bg-gradient-to-t from-black via-black/40 to-transparent z-[1]">
+            </div>
+            <div
+              class="jsx-c08f2ff80ea7a750 absolute inset-0 bg-gradient-to-r from-black/60 via-transparent to-transparent z-[1]">
+            </div>
+            <div class="jsx-c08f2ff80ea7a750 relative z-10">
+              <div style="opacity: 1; transform: none;"><span
+                  class="jsx-c08f2ff80ea7a750 text-purple-400 font-black text-xs uppercase tracking-[0.4em] mb-2 block drop-shadow-md">Arena
+                  Live Now</span>
+                <h3
+                  class="jsx-c08f2ff80ea7a750 text-6xl font-black italic uppercase tracking-tighter mb-6 text-white drop-shadow-2xl">
+                  Slither <span class="jsx-c08f2ff80ea7a750 text-purple-500 text-glow">Pay$</span></h3><a
+                  href="wallet.html" target="_blank" rel="noopener noreferrer" class="jsx-c08f2ff80ea7a750"><button
+                    class="jsx-c08f2ff80ea7a750 bg-white cursor-pointer text-black px-12 py-4 rounded-xl font-black uppercase text-xs hover:bg-purple-600 hover:text-white transition-all duration-300 shadow-[0_10px_30px_rgba(255,255,255,0.2)] hover:shadow-[0_10px_30px_rgba(168,85,247,0.4)] transform hover:-translate-y-1">⚡
+                    Claim Airdrop</button></a>
+              </div>
+            </div>
+            <div
+              class="jsx-c08f2ff80ea7a750 absolute -inset-full bg-[radial-gradient(circle_at_center,rgba(168,85,247,0.1)_0%,transparent_70%)] animate-pulse">
+            </div>
+          </div>
+          <div class="jsx-c08f2ff80ea7a750 relative group flex flex-col flex-1 min-h-0 min-h-[530px] max-h-[530px]">
+            <div
+              class="jsx-c08f2ff80ea7a750 absolute -inset-1 bg-gradient-to-r from-purple-600/20 to-cyan-500/20 rounded-[2.5rem] blur-2xl opacity-0 group-hover:opacity-100 transition duration-1000">
+            </div>
+            <div
+              class="jsx-c08f2ff80ea7a750 relative bg-[#0d0d0f]/80 backdrop-blur-2xl border border-white/10 rounded-[2rem] p-8 flex flex-col flex-1 overflow-hidden transition-all duration-500 hover:border-purple-500/30 shadow-2xl">
+              <div
+                class="jsx-c08f2ff80ea7a750 absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-purple-400/20 to-transparent">
+              </div>
+              <div
+                class="jsx-c08f2ff80ea7a750 flex justify-between items-center mb-8 pb-6 border-b border-white/5 shrink-0">
+                <div class="jsx-c08f2ff80ea7a750 flex items-center gap-4">
+                  <div class="jsx-c08f2ff80ea7a750 relative flex h-3 w-3"><span
+                      class="jsx-c08f2ff80ea7a750 animate-ping absolute inline-flex h-full w-full rounded-full opacity-75 bg-cyan-400"></span><span
+                      class="jsx-c08f2ff80ea7a750 relative inline-flex rounded-full h-3 w-3 bg-cyan-500"></span></div>
+                  <h3 class="jsx-c08f2ff80ea7a750 text-sm font-black uppercase tracking-[0.3em] text-white/90">Active
+                    Positions</h3>
+                </div>
+                <div
+                  class="jsx-c08f2ff80ea7a750 flex items-center gap-2 bg-black/40 border border-white/5 px-4 py-2 rounded-full backdrop-blur-md">
+                  <span class="jsx-c08f2ff80ea7a750 text-[10px] font-black text-cyan-400 tracking-tighter">0</span><span
+                    class="jsx-c08f2ff80ea7a750 text-[10px] font-bold text-white/40 uppercase tracking-widest">Nodes</span>
+                </div>
+              </div>
+              <div class="jsx-c08f2ff80ea7a750 relative flex-1 min-h-0">
+                <div
+                  class="jsx-c08f2ff80ea7a750 absolute inset-x-0 top-0 h-10 bg-gradient-to-b from-[#0d0d0f] to-transparent z-10 pointer-events-none opacity-80">
+                </div>
+                <div class="jsx-c08f2ff80ea7a750 space-y-4 overflow-y-auto pr-3 h-full custom-scrollbar pt-6 pb-12">
+                  <div class="jsx-c08f2ff80ea7a750 flex flex-col items-center justify-center h-full py-20 opacity-20">
+                    <p class="jsx-c08f2ff80ea7a750 text-sm font-black italic uppercase tracking-widest">No Active
+                      Nodes Found</p>
+                  </div>
+                </div>
+                <div
+                  class="jsx-c08f2ff80ea7a750 absolute inset-x-0 bottom-0 h-16 bg-gradient-to-t from-[#0d0d0f] to-transparent z-10 pointer-events-none opacity-90">
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+    </div>
+  </main><!--$--><!--/$-->
+  <div class="fixed top-6 right-6 z-[200] flex flex-col gap-3 pointer-events-none"></div><mlc-auabcgummwym
+    data-scrapbook-shadowdom="&lt;link rel=&quot;stylesheet&quot; href=&quot;cmt76r3mgweOQ3yuF5vYMunwSMHcBpg4ufmF2XRv3DpsCYhjuPGsj0UGHwtVcln611OCobtpWJ0F6Xw4qf3e2Ymm5KSm-okcFOBYr8T1MDNXy34bNczIbdrl.css&quot;&gt;"
+    data-scrapbook-shadowdom-mode="closed"></mlc-auabcgummwym><next-route-announcer style="position: absolute;"
+    data-scrapbook-shadowdom="&lt;div aria-live=&quot;assertive&quot; id=&quot;__next-route-announcer__&quot; role=&quot;alert&quot; style=&quot;position: absolute; border: 0px; height: 1px; margin: -1px; padding: 0px; width: 1px; clip: rect(0px, 0px, 0px, 0px); overflow: hidden; white-space: nowrap; overflow-wrap: normal;&quot;&gt;&lt;/div&gt;"></next-route-announcer><w3m-modal
+    style="--local-modal-padding: var(--apkt-spacing-1);" data-border="false" data-scrapbook-adoptedstylesheets="0"
+    data-scrapbook-shadowdom="&lt;!----&gt;"></w3m-modal>
+  <script
+    data-scrapbook-elem="basic-loader">(function () { var k1 = "data-scrapbook-shadowdom", k2 = "data-scrapbook-canvas", k3 = "data-scrapbook-input-indeterminate", k4 = "data-scrapbook-input-checked", k5 = "data-scrapbook-option-selected", k6 = "data-scrapbook-input-value", k7 = "data-scrapbook-textarea-value", k8 = "data-scrapbook-adoptedstylesheets", k9 = /^data-scrapbook-adoptedstylesheet-(\d+)$/, k10 = "data-scrapbook-shadowdom-mode", k11 = "data-scrapbook-shadowdom-clonable", k12 = "data-scrapbook-shadowdom-delegates-focus", k13 = "data-scrapbook-shadowdom-serializable", k14 = "data-scrapbook-shadowdom-slot-assignment", k15 = "data-scrapbook-slot-assigned", k16 = "data-scrapbook-slot-index", k17 = /^scrapbook-slot-index=(\d+)$/, k18 = '/scrapbook-slot-index', d = document, r = d.documentElement, $s = !!r.attachShadow, $as = !!d.adoptedStyleSheets, $c = !!window.HTMLCanvasElement, $sa = !!d.createElement('slot').assign, sle = [], sls = [], slt = function (r) { if ($sa) { var E = r.childNodes, i, e, s, m; for (i = 0; i < E.length; i++) { e = E[i]; if (e.nodeType === 8) { s = e.nodeValue; if (m = s.match(k17)) { s = e.nextSibling; if (s.nodeType === 3) { sls[m[1]] = s; } r.removeChild(e); i--; } else if (s === k18) { r.removeChild(e); i--; } } } } }, sl = function () { var i = sle.length, j, d, e; while (i--) { d = sle[i]; e = d.elem; d = d.value.split(','); j = d.length; while (j--) { d[j] = sls[parseInt(d[j], 10)]; } try { try { e.assign.apply(e, d); } catch (ex) { if (ex.message.includes('must have a callable @@iterator')) { e.assign(d); } else { throw ex; } } } catch (ex) { console.error(ex); } } }, asl = (function (r) { var l = [], E, i, e, m, c, j; if ($as) { E = r.attributes; i = E.length; while (i--) { e = E[i]; if (!(m = e.nodeName.match(k9))) { continue; } c = l[m[1]] = new CSSStyleSheet(); r.removeAttribute(m[0]); m = e.nodeValue.split('\n\n'); j = m.length; while (j--) { try { m[j] && c.insertRule(m[j]); } catch (ex) { console.error(ex); } } } } return l; })(r), as = function (d, e) { var l, i, I; if ($as && (l = e.getAttribute(k8)) !== null) { l = l.split(',').map(i => asl[i]); d.adoptedStyleSheets = d.adoptedStyleSheets.concat(l); e.removeAttribute(k8); } }, fn = function (r) { var E = r.querySelectorAll ? r.querySelectorAll("*") : r.getElementsByTagName("*"), i = E.length, e, d, s, m; while (i--) { e = E[i]; s = e.shadowRoot; if ($s && (d = e.getAttribute(k1))) { if (!s) { try { s = e.attachShadow({ mode: (m = e.getAttribute(k10)) !== null ? m : 'open', clonable: e.hasAttribute(k11), delegatesFocus: e.hasAttribute(k12), serializable: e.hasAttribute(k13), slotAssignment: (m = e.getAttribute(k14)) !== null ? m : void 0, }); s.innerHTML = d; } catch (ex) { console.error(ex); } } e.removeAttribute(k1); e.removeAttribute(k10); e.removeAttribute(k11); e.removeAttribute(k12); e.removeAttribute(k13); e.removeAttribute(k14); } if ($c && (d = e.getAttribute(k2)) !== null) { (function () { var c = e, g = new Image(); g.onload = function () { c.getContext('2d').drawImage(g, 0, 0); }; g.src = d; })(); e.removeAttribute(k2); } if ((d = e.getAttribute(k3)) !== null) { e.indeterminate = true; e.removeAttribute(k3); } if ((d = e.getAttribute(k4)) !== null) { e.checked = d === 'true'; e.removeAttribute(k4); } if ((d = e.getAttribute(k5)) !== null) { e.selected = d === 'true'; e.removeAttribute(k5); } if ((d = e.getAttribute(k6)) !== null) { e.value = d; e.removeAttribute(k6); } if ((d = e.getAttribute(k7)) !== null) { e.value = d; e.removeAttribute(k7); } if ($sa && (d = e.getAttribute(k15)) !== null) { sle.push({ elem: e, value: d }); e.removeAttribute(k15); } if ($sa && (d = e.getAttribute(k16)) !== null) { sls[d] = e; e.removeAttribute(k16); } if (s) { slt(e); as(s, e); fn(s); } } }; as(d, r); fn(d); sl(); })()</script>
+</body>
+
+</html>
